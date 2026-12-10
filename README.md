@@ -1,4 +1,4 @@
-# Repository of Exercises 2026.12 through 2027.05, as training to become an LLM Engineer
+# Repository of Exercises 2026.12 through 2027.05, towards training to become an LLM Engineer
 
 AIFFEL_Quest_LLM  
 ├── DL                  # Quests for ML and Deep Learning Basic Modules
