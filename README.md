@@ -1,10 +1,10 @@
 # Repository of Exercises 2026.12 through 2027.05, as training to become an LLM Engineer
 
 AIFFEL_Quest_LLM  
-├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트  
+├── DL                  # Quests for ML and Deep Learning Basic Modules
 │   └── DL01  
 │       └── README.md  
-├── NLP                 # 자연어 처리(Natural Language Processing) 기초 모듈의 퀘스트  
+├── NLP                 # Quests for Natural Language Processing Basic Modules  
 │   ├── NLP01  
 │   │   └── README.md  
 │   ├── NLP02  
@@ -15,12 +15,12 @@ AIFFEL_Quest_LLM
 │   │   └── README.md  
 │   └── NLP05  
 │       └── README.md  
-├── LLM                 # LLM(Large Language Model) 모듈의 퀘스트  
+├── LLM                 # Quests for LLM(Large Language Model) Modules  
 │   ├── LLM01  
 │   │   └── README.md  
 │   ├── LLM02  
 │   │   └── README.md  
 │   └── LLM03  
 │       └── README.md  
-└── Python                 # 파이썬 모듈의 퀘스트  
+└── Python                 # Quests for Python Modules  
     └── README.md  
